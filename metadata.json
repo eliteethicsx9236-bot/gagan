@@ -1,0 +1,6 @@
+{
+  "name": "Kling AI Video Generator",
+  "description": "A mobile-friendly personal AI video generation web app using Kling AI API for Text-to-Video, Image-to-Video, and Frame-to-Frame creation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
